@@ -1,3 +1,3 @@
 ## Subpages
 
-- [Combos](Combo.md)
+- [Combos](Combos.md)
